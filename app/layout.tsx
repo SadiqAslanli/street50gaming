@@ -7,9 +7,9 @@ const body = localFont({ src: [{ path: "../fonts/SairaCondensed-Medium.ttf", wei
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://street50gaming.vercel.app"),
-  openGraph: { title: "Street50", description: "Sumqayıt küçələrində sürüş oyunu. Windows üçün pulsuz.", images: [{ url: "/img/paylas.jpg", width: 1200, height: 630 }], locale: "az_AZ", type: "website" },
+  openGraph: { title: "Street50", description: "Sumqayıt küçələrində sürüş oyunu. Windows və Android üçün pulsuz.", images: [{ url: "/img/paylas.jpg", width: 1200, height: 630 }], locale: "az_AZ", type: "website" },
   title: "Street50: Sumqayıt küçələrində sürüş oyunu",
-  description: "Sumqayıtın küçələrində tək və ya dostlarınızla birlikdə maşın sürün. Windows üçün pulsuz yükləyin.",
+  description: "Sumqayıtın küçələrində tək və ya dostlarınızla birlikdə maşın sürün. Windows və Android üçün pulsuz yükləyin.",
 };
 export const viewport: Viewport = { themeColor: "#14202b" };
 

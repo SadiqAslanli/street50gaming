@@ -3,6 +3,7 @@ import { stat } from "node:fs/promises";
 import path from "node:path";
 import { Readable } from "node:stream";
 import release from "@/data/release.json";
+import android from "@/data/android.json";
 
 // What an installed game asks for: /download/version.json, then the setup named in it.
 // The setup is too big for the site's host, so it lies in the newest GitHub release; SETUP_BASE names another place.
@@ -14,6 +15,8 @@ export const dynamic = "force-dynamic";
 export async function GET(_: Request, { params }: { params: Promise<{ file: string }> }) {
   const { file } = await params;
   if (file === "version.json") return Response.json(release, { headers: { "Cache-Control": "no-cache" } });
+  // the phone's file lies in a release of its own, so that the installed games keep finding theirs in the newest one
+  if (file === "android") return Response.redirect(`https://github.com/SadiqAslanli/street50gaming/releases/download/${android.tag}/${android.file}`, 302);
   if (file !== release.file && file !== "latest") return new Response("Not found", { status: 404 });
 
   const dir = process.env.RELEASE_DIR;

@@ -3,6 +3,7 @@ import Compare from "@/components/Compare";
 import Drive from "@/components/Drive";
 import Weather from "@/components/Weather";
 import release from "@/data/release.json";
+import android from "@/data/android.json";
 
 const skies = [
   { img: "hava-yagis", name: "Yağış", text: "Asfalt islanır, stop işıqları yolda əks olunur. Əyləc yolu uzanır, sürəti əvvəlcədən azaldın." },
@@ -60,6 +61,7 @@ export default function Page() {
             <h1>Sumqayıt küçələrində sükan arxasına keçin</h1>
             <p>Tanış küçələr, canlı nəqliyyat, dəyişən hava. Tək sürün və ya dostlarınızı öz serverinizə dəvət edin.</p>
             <a className="btn big" href="/download/latest">Windows üçün yüklə</a>
+            <a className="btn big phone" href="/download/android">Telefon üçün yüklə</a>
             <small>Pulsuz, versiya {release.version}, {mb} MB</small>
           </div>
         </section>
@@ -114,11 +116,14 @@ export default function Page() {
             <h2>Yükləyin və yola çıxın</h2>
             <a className="btn big" href="/download/latest">Street50 {release.version} yüklə</a>
             <small>Windows üçün quraşdırma faylı, {mb} MB</small>
-            {release.news && <p className="news"><b>Bu versiyada:</b> {release.news}</p>}
+            <a className="btn big" href="/download/android">Android {android.version} yüklə</a>
+            <small>Telefon üçün APK faylı, {Math.round(android.size / 1e6)} MB. Bu, sınaq versiyasıdır.</small>
+            {release.news && <p className="news"><b>Windows {release.version} versiyasında:</b> {release.news}</p>}
           </div>
           <dl>
-            <div><dt>Sistem tələbi</dt><dd>64 bitlik Windows 10 və ya Windows 11.</dd></div>
-            <div><dt>Yenilənmə</dt><dd>Oyun hər açılanda yeni versiyanı yoxlayır. Yeni versiya varsa, menyuda «Güncəllə» düyməsi görünür. Yaddaşınız və mahnılarınız silinmir.</dd></div>
+            <div><dt>Sistem tələbi</dt><dd>Kompüter: 64 bitlik Windows 10 və ya Windows 11. Telefon: Android 8 və ya daha yeni, 64 bitlik prosessor.</dd></div>
+            <div><dt>Telefona necə qurmalı</dt><dd>APK faylını telefonda yükləyib açın. Telefon soruşsa, brauzerə «Naməlum tətbiqləri quraşdırmaq» icazəsi verin. Telefon versiyası özü yenilənmir, yenisini buradan yükləyin.</dd></div>
+            <div><dt>Windows-da yenilənmə</dt><dd>Oyun hər açılanda yeni versiyanı yoxlayır. Yeni versiya varsa, menyuda «Güncəllə» düyməsi görünür. Yaddaşınız və mahnılarınız silinmir.</dd></div>
             <div><dt>Windows xəbərdarlıq göstərsə</dt><dd>Oyunun rəqəmsal imzası hələ yoxdur, ona görə belə pəncərə çıxa bilər. «Ətraflı məlumat», sonra «Yenə də işə sal» seçin.</dd></div>
           </dl>
         </section>

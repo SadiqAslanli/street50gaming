@@ -141,3 +141,6 @@ footer p { flex: 1 1 24rem; max-width: 76ch; }
 }
 @media (max-width: 520px) { .places, .lane, .lane.three, .inside { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .weather > img { transition: none; } }
+.lead .btn.big { margin: 0 .8rem .8rem 0; }
+.lead .phone { background: #fff; color: var(--ink); }
+.lead .phone:hover { background: var(--line); }

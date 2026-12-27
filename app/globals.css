@@ -1,0 +1,142 @@
+:root { --night: #14202b; --asphalt: #2b3138; --line: #f5b400; --red: #d3202a; --sand: #ecd9ad; --paper: #f3f5f6; --ink: #1a2026; --side: max(clamp(1rem, 4vw, 3.5rem), calc((100vw - 1360px) / 2)); }
+* { box-sizing: border-box; margin: 0; min-width: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 4rem; background: var(--night); }
+body { font: 500 1.25rem/1.5 var(--body), sans-serif; color: var(--paper); overflow-x: clip; }
+h1, h2, h3, dt { font-family: var(--display), sans-serif; font-weight: 900; line-height: .95; text-wrap: balance; }
+h1 { font-size: clamp(2.9rem, 5.6vw, 5.8rem); }
+h2 { font-size: clamp(2.6rem, 5.4vw, 5rem); }
+h3, dt { font-size: 1.9rem; line-height: 1.05; }
+p, dd, li { text-wrap: pretty; }
+a { color: inherit; }
+img { display: block; max-width: 100%; }
+:focus-visible { outline: 3px solid var(--line); outline-offset: 3px; }
+
+.btn { display: inline-block; background: var(--red); color: #fff; font-weight: 700; font-size: 1.35rem; line-height: 1.2; padding: .7rem 1.5rem; border-radius: 4px; text-decoration: none; transition: background .15s; }
+.btn:hover { background: #ad141d; }
+.btn.small { font-size: 1.1rem; padding: .55rem 1.1rem; }
+.btn.big { font-size: clamp(1.4rem, 2.2vw, 1.8rem); padding: .95rem 1.9rem; }
+.picks { display: flex; flex-wrap: wrap; gap: .5rem; }
+.picks button { font: 700 1.15rem/1.2 var(--body), sans-serif; min-height: 44px; padding: .5rem 1.1rem; border: 2px solid currentColor; border-radius: 4px; background: none; color: inherit; cursor: pointer; }
+.picks button[aria-pressed="true"] { background: var(--line); border-color: var(--line); color: var(--ink); }
+.head { display: grid; grid-template-columns: 1.25fr 1fr; gap: 1rem 4rem; align-items: end; margin-bottom: clamp(1.8rem, 4vw, 3.2rem); }
+.head p { max-width: 48ch; }
+
+.bar { position: fixed; inset: 0 0 auto; z-index: 20; display: flex; align-items: center; gap: 1.8rem; padding: .55rem var(--side); background: var(--night); }
+.mark { margin-right: auto; }
+.mark img { width: auto; height: 2.7rem; }
+.bar nav { display: flex; gap: 1.6rem; }
+.bar nav a { text-decoration: none; padding: .5rem 0; }
+.bar nav a:hover { text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .3em; text-decoration-thickness: 3px; }
+
+.hero { position: relative; height: 100svh; min-height: 640px; max-height: 1100px; overflow: clip; background: #c79a7d; color: var(--ink); }
+.layer { position: absolute; inset: 0; will-change: transform; }
+.layer { left: -17vw; }
+.layer img { object-fit: cover; object-position: 30% 50%; }
+.lead { position: absolute; z-index: 3; right: var(--side); top: 50%; transform: translateY(-46%); width: min(35vw, 35rem); }
+.lead p { font-size: clamp(1.25rem, 1.7vw, 1.55rem); line-height: 1.35; margin: 1.2rem 0 1.6rem; }
+.lead small { display: block; margin-top: .8rem; font-size: 1.1rem; font-weight: 700; }
+
+.weather { position: relative; min-height: min(100svh, 62vw); display: flex; align-items: flex-end; overflow: clip; background: var(--night); }
+.weather > img { object-fit: cover; opacity: 0; transition: opacity .6s; }
+.weather > img.on { opacity: 1; }
+.weather-text { position: relative; width: 100%; padding: 12rem var(--side) 2.6rem; background: linear-gradient(#14202b00, #14202be8 58%); }
+.weather-text .picks { margin: 1.4rem 0 1rem; }
+.weather-text p { max-width: 58ch; min-height: 3em; }
+
+.town, .compare, .cars { padding: clamp(4rem, 8vw, 7rem) var(--side); }
+.places { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem 1.2rem; }
+.places figure:nth-child(-n + 2) { grid-column: span 2; }
+.places img { width: 100%; height: auto; border-radius: 6px; }
+figcaption { margin-top: .8rem; }
+figcaption p { line-height: 1.35; margin-top: .2rem; }
+
+.compare { background: var(--paper); color: var(--ink); }
+.compare .picks { margin-bottom: 1.2rem; }
+.frame { position: relative; aspect-ratio: 16 / 8; overflow: clip; border-radius: 6px; cursor: ew-resize; touch-action: pan-y; user-select: none; }
+.frame img { object-fit: cover; }
+.game { position: absolute; inset: 0; clip-path: inset(0 calc(100% - var(--at)) 0 0); }
+.line { position: absolute; inset: 0 auto 0 var(--at); width: 6px; margin-left: -3px; background: repeating-linear-gradient(#fff 0 34px, #fff0 34px 56px); pointer-events: none; }
+.line i { position: absolute; top: 50%; left: 50%; width: 3.4rem; height: 3.4rem; margin: -1.7rem; border-radius: 50%; background: #fff; border: 6px solid var(--red); }
+.line i::before, .line i::after { content: ""; position: absolute; top: 50%; border: .5rem solid #0000; margin-top: -.5rem; }
+.line i::before { left: -.05rem; border-right-color: #111; }
+.line i::after { right: -.05rem; border-left-color: #111; }
+.tag { position: absolute; bottom: 1rem; padding: .2rem .8rem; background: var(--night); color: #fff; font-weight: 700; border-radius: 3px; }
+.tag.left { left: 1rem; } .tag.right { right: 1rem; }
+.frame input { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0; pointer-events: none; }
+.frame:has(input:focus-visible) { outline: 3px solid var(--red); outline-offset: 4px; }
+.credit { margin-top: .7rem; font-size: 1.05rem; }
+
+/* four cars on one stretch of road */
+.cars { background: var(--sand); color: var(--ink); }
+.lane { position: relative; isolation: isolate; display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+.lane::before { content: ""; position: absolute; z-index: -1; left: calc(var(--side) * -1); right: calc(var(--side) * -1); top: 4.2rem; height: 9.5rem; background: linear-gradient(90deg, #0000 50%, var(--asphalt) 0) 0 50% / 9rem 8px, linear-gradient(var(--paper), var(--paper)) 0 50% / 100% 8px no-repeat, var(--asphalt); }
+.lane img { width: 100%; height: 13rem; object-fit: contain; object-position: 50% 60%; }
+.lane h3 { margin-top: 2rem; font-size: 2.4rem; }
+.inside { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-top: clamp(2.5rem, 5vw, 4rem); padding-top: 1.6rem; border-top: 6px solid var(--asphalt); }
+dd { margin-top: .4rem; line-height: 1.4; }
+
+.online { position: relative; min-height: 100svh; display: flex; align-items: flex-end; justify-content: flex-end; overflow: clip; padding: 24rem var(--side) 0; }
+.online > img { object-fit: cover; }
+.panel { position: relative; background: var(--night); padding: clamp(1.4rem, 3vw, 2.8rem); width: min(100%, 44rem); border-radius: 6px 6px 0 0; }
+.panel > p { margin-top: .8rem; }
+ol { padding: 0; list-style: none; margin-top: 1.3rem; display: grid; gap: .8rem; }
+li b { color: var(--line); }
+
+.get { background: var(--red); padding: clamp(4rem, 8vw, 7rem) var(--side); display: grid; grid-template-columns: 1.25fr 1fr; gap: 3rem 5rem; }
+.get .btn { background: #fff; color: var(--ink); margin: 1.8rem 0 .8rem; }
+.get .btn:hover { background: var(--line); }
+.get small { display: block; font-size: 1.15rem; }
+.news { margin-top: 1.6rem; max-width: 44ch; }
+.get dl { display: grid; gap: 1.6rem; align-content: start; }
+footer { padding: 2rem var(--side); display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 2rem; font-size: 1.05rem; }
+footer img { width: auto; height: 2.4rem; }
+footer p { flex: 1 1 24rem; max-width: 76ch; }
+
+.plain { padding: 2rem var(--side) 5rem; display: grid; gap: 1.2rem; }
+.plain img { width: auto; height: 3rem; }
+.plain h1 { margin-top: 2rem; }
+.plain p { max-width: 60ch; }
+
+.dial { position: fixed; z-index: 15; right: 1.2rem; bottom: 1.2rem; width: 6rem; height: 6rem; border-radius: 50%; background: #14202be0; color: #fff; text-align: center; }
+.dial svg { position: absolute; inset: 0; }
+.arc { fill: none; stroke: #ffffff70; stroke-width: 5; }
+.arc.red { stroke: var(--red); }
+.needle { stroke: var(--line); stroke-width: 4; stroke-linecap: round; }
+.speed { position: absolute; inset: 60% 0 auto; font: 900 1.5rem/1 var(--display), sans-serif; font-variant-numeric: tabular-nums; }
+.unit { position: absolute; inset: 85% 0 auto; font-size: .72rem; line-height: 1; }
+.limit { position: absolute; left: -1.5rem; top: -.3rem; z-index: 1; width: 2.9rem; height: 2.9rem; border-radius: 50%; background: #fff; border: 5px solid var(--red); color: #111; font: 900 1.35rem/2.3rem var(--display), sans-serif; transition: transform .2s; }
+.limit[data-over="true"] { transform: scale(1.18); }
+
+@media (max-width: 1100px) {
+  .lane, .inside { grid-template-columns: 1fr 1fr; }
+  .lane { row-gap: 2.5rem; }
+  .lane::before { display: none; }
+  .lane article { position: relative; isolation: isolate; }
+  .lane article::before { content: ""; position: absolute; z-index: -1; inset: 4.2rem 0 auto; height: 8.6rem; background: var(--asphalt); border-radius: 6px; }
+  .places { grid-template-columns: 1fr 1fr; }
+  .places figure:nth-child(-n + 2) { grid-column: auto; }
+}
+@media (max-width: 760px) {
+  .dial { display: none; }
+  html { scroll-padding-top: 7.2rem; }
+  body { font-size: 1.2rem; }
+  .bar { flex-wrap: wrap; gap: 0 1rem; padding-top: .45rem; padding-bottom: 0; }
+  .mark img { height: 2.3rem; }
+  .bar nav { order: 3; flex: 1 0 100%; justify-content: space-between; gap: .5rem; }
+  .bar nav a { min-height: 44px; display: flex; align-items: center; }
+  .head, .get { grid-template-columns: 1fr; }
+  .hero { height: auto; min-height: 0; max-height: none; padding: 8rem var(--side) 88vw; }
+  .hero .layer { inset: auto 0 0; height: 58%; }
+  .hero .layer:first-child { mask-image: linear-gradient(#0000, #000 40%); }
+  .hero .layer img { object-fit: cover; object-position: 26% 100%; }
+  .lead { position: relative; inset: auto; transform: none; width: auto; }
+  .weather { min-height: 0; padding-top: 62vw; }
+  .weather > img { inset: 0 0 auto !important; height: 70vw !important; }
+  .weather-text { padding-top: 5rem; background: linear-gradient(#14202b00, var(--night) 4.5rem); }
+  .frame { aspect-ratio: 4 / 3; }
+  .online { min-height: 0; padding: 58vw 0 0; }
+  .online > img { object-position: 50% 0; }
+  .panel { border-radius: 0; }
+}
+@media (max-width: 520px) { .places, .lane, .inside { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .weather > img { transition: none; } }

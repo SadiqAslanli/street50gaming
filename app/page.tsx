@@ -1,0 +1,126 @@
+import Image from "next/image";
+import Compare from "@/components/Compare";
+import Drive from "@/components/Drive";
+import Weather from "@/components/Weather";
+import release from "@/data/release.json";
+
+const skies = [
+  { img: "hava-yagis", name: "Yağış", text: "Asfalt islanır, stop işıqları yolda əks olunur. Əyləc yolu uzanır, sürəti əvvəlcədən azaldın." },
+  { img: "hava-gece", name: "Gecə", text: "Küçə fənərləri və bayram işıqları yanır. Faraları yandırmağı unutmayın." },
+  { img: "hava-qurub", name: "Qürub", text: "Günəş alçalır, kölgələr uzanır, yolun üstünə yüngül duman çökür." },
+  { img: "hava-qar", name: "Qar", text: "Təkərlərin tutuşu azalır. Sükanı və qazı yumşaq işlədin." },
+];
+const places = [
+  { img: "goyercin", name: "Göyərçin abidəsi", text: "Sülh küçəsinin sonunda, dənizin yaxınlığında." },
+  { img: "giris", name: "Şəhərin girişi", text: "Gecə işıqları ilə sizi qarşılayan tağ." },
+  { img: "univ", name: "Dövlət Universiteti", text: "Qarşısındakı dayanacaqda tələbələr avtobus gözləyir." },
+  { img: "bagca", name: "Bağça Şəhər", text: "Piyada düyməni basanda svetofor qırmızıya keçir." },
+  { img: "karvan", name: "Karvan bazarı", text: "Avtobuslar burada sərnişin düşürüb-götürür." },
+  { img: "heyder", name: "Heydər parkı", text: "Fəvvarələr və işıqlı xiyaban." },
+];
+const cars = [
+  { img: "lada2107", name: "07", text: "Hekayə bu maşınla başlayır. Arxası yüngüldür, döngədə tez sürüşür." },
+  { img: "niva", name: "Niva", text: "Dördtəkərli ötürmə. Asfalt bitəndə də yoluna davam edir." },
+  { img: "sorento", name: "Sorento 2003", text: "3,8 litrlik V6 mühərrik. Ağır, rahat və güclüdür." },
+  { img: "dena", name: "Xəzər", text: "Müasir salon, böyük monitor, sakit gediş." },
+];
+const inside = [
+  { name: "Canlı şəhər", text: "Avtobuslar marşrut üzrə işləyir, piyadalar yolu keçir, svetoforlar növbə ilə yanır." },
+  { name: "Yol polisi", text: "Sürət həddini aşsanız, arxanızca düşə bilər." },
+  { name: "Maşının monitoru", text: "Xəritə, radio, öz mahnılarınız və YouTube sürərkən əlinizin altındadır." },
+  { name: "Qaraj", text: "Rəngi, diskləri, asqını və nömrəni zövqünüzə görə dəyişin." },
+];
+const commons = "https://commons.wikimedia.org/wiki/File:";
+const pairs = [
+  { img: "goyercin", name: "Göyərçin", credit: "Foto: Fidan's amazing world, CC BY-SA 4.0, kəsilmiş variant", link: commons + "Goyerchin_Parki,symbol_of_Sumgayit_an_amazing_place_to_walk_by_and_enjoy.jpg" },
+  { img: "yazi", name: "Girişdəki yazı", credit: "Foto: Aykhan Zayedzadeh, CC BY-SA 4.0, kəsilmiş variant", link: commons + "Entrance_sign_of_Sumqay%C4%B1t.jpg" },
+  { img: "mescid", name: "Cümə məscidi", credit: "Foto: Qolcomaq, CC BY-SA 4.0, kəsilmiş variant", link: commons + "C%C3%BCm%C9%99_m%C9%99scidi_(Sumqay%C4%B1t).jpg" },
+  { img: "bulvar", name: "Bulvar", credit: "Foto: Tərxan Paşazadə, CC BY-SA 4.0", link: commons + "Sumqay%C4%B1t_bulvar%C4%B1,_04.09.2016_-_20.jpg" },
+];
+const mb = Math.round(release.size / 1048576);
+
+export default function Page() {
+  return (
+    <>
+      <Drive />
+      <header className="bar">
+        <a className="mark" href="#"><Image src="/img/logo.png" alt="Street50" width={2000} height={559} priority /></a>
+        <nav aria-label="Bölmələr"><a href="#hava">Hava</a><a href="#seher">Şəhər</a><a href="#masinlar">Maşınlar</a><a href="#onlayn">Onlayn</a></nav>
+        <a className="btn small" href="#yukle">Yüklə</a>
+      </header>
+
+      <main>
+        <section className="hero" data-limit="60">
+          <div className="layer" data-depth="0.6"><Image src="/img/hero-back.jpg" alt="" fill priority sizes="100vw" /></div>
+          <div className="layer" data-depth="0.8"><Image src="/img/hero-car.png" alt="Qırmızı 07 yaş yolda sürətlənir, egzozundan alov çıxır" fill priority sizes="100vw" /></div>
+          <div className="lead">
+            <h1>Sumqayıt küçələrində sükan arxasına keçin</h1>
+            <p>Tanış küçələr, canlı nəqliyyat, dəyişən hava. Tək sürün və ya dostlarınızı öz serverinizə dəvət edin.</p>
+            <a className="btn big" href="/download/latest">Windows üçün yüklə</a>
+            <small>Pulsuz, versiya {release.version}, {mb} MB</small>
+          </div>
+        </section>
+
+        <Weather skies={skies} />
+
+        <section className="town" id="seher" data-limit="50">
+          <div className="head"><h2>Tanıdığınız yerlər</h2><p>Küçələr açıq xəritə əsasında, binalar isə fotoşəkillərə baxılaraq qurulub. Hər yeni versiyada şəhər bir az da böyüyür.</p></div>
+          <div className="places">
+            {places.map((p, i) => (
+              <figure key={p.img}>
+                <Image src={`/img/${p.img}.jpg`} alt={`${p.name}, oyundan görüntü`} width={1600} height={900} sizes={i < 2 ? "(max-width: 700px) 100vw, 50vw" : "(max-width: 700px) 100vw, 25vw"} />
+                <figcaption><h3>{p.name}</h3><p>{p.text}</p></figcaption>
+              </figure>
+            ))}
+          </div>
+        </section>
+
+        <section className="compare" id="muqayise" data-limit="70">
+          <div className="head"><h2>Oyunda və həyatda</h2><p>Eyni yerin iki görüntüsü. Ortadakı xətti sürüşdürüb müqayisə edin.</p></div>
+          <Compare pairs={pairs} />
+        </section>
+
+        <section className="cars" id="masinlar" data-limit="90">
+          <div className="head"><h2>Köhnə 07-dən öz qarajınıza</h2><p>Yarışlarda pul qazanın, yeni maşın alın və onu qarajda istədiyiniz kimi dəyişin.</p></div>
+          <div className="lane">
+            {cars.map((c) => (
+              <article key={c.img}>
+                <Image src={`/img/car-${c.img}.png`} alt={`${c.name}, oyundakı görünüşü`} width={800} height={450} sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 25vw" />
+                <h3>{c.name}</h3><p>{c.text}</p>
+              </article>
+            ))}
+          </div>
+          <dl className="inside">{inside.map((x) => <div key={x.name}><dt>{x.name}</dt><dd>{x.text}</dd></div>)}</dl>
+        </section>
+
+        <section className="online" id="onlayn" data-limit="40">
+          <Image src="/img/online.jpg" alt="" fill sizes="100vw" />
+          <div className="panel">
+            <h2>Dostlarınızla eyni yolda</h2>
+            <p>Server öz kompüterinizdə açılır, ayrıca heç nə qurmaq lazım deyil.</p>
+            <ol>
+              <li><b>Server açın.</b> Ad verin, istəsəniz, şifrə qoyun və şəhərə daxil olun.</li>
+              <li><b>Dostunuzu dəvət edin.</b> Eyni Wi-Fi şəbəkəsində olan dostunuz serveri siyahıda görür. Başqa evdən qoşulmaq hər iki tərəfin internet provayderindən asılıdır.</li>
+              <li><b>Birlikdə sürün.</b> Hamı eyni maşınları, avtobusları və svetoforları görür.</li>
+            </ol>
+          </div>
+        </section>
+
+        <section className="get" id="yukle" data-limit="20">
+          <div className="get-main">
+            <h2>Yükləyin və yola çıxın</h2>
+            <a className="btn big" href="/download/latest">Street50 {release.version} yüklə</a>
+            <small>Windows üçün quraşdırma faylı, {mb} MB</small>
+            {release.news && <p className="news"><b>Bu versiyada:</b> {release.news}</p>}
+          </div>
+          <dl>
+            <div><dt>Sistem tələbi</dt><dd>64 bitlik Windows 10 və ya Windows 11.</dd></div>
+            <div><dt>Yenilənmə</dt><dd>Oyun hər açılanda yeni versiyanı yoxlayır. Yeni versiya varsa, menyuda «Güncəllə» düyməsi görünür. Yaddaşınız və mahnılarınız silinmir.</dd></div>
+            <div><dt>Windows xəbərdarlıq göstərsə</dt><dd>Oyunun rəqəmsal imzası hələ yoxdur, ona görə belə pəncərə çıxa bilər. «Ətraflı məlumat», sonra «Yenə də işə sal» seçin.</dd></div>
+          </dl>
+        </section>
+      </main>
+      <footer><Image src="/img/logo.png" alt="Street50" width={2000} height={559} /><p>Maşın markaları sahiblərinə məxsusdur, oyunun onlarla əlaqəsi yoxdur.</p><a href="/lisenziyalar">Lisenziyalar</a></footer>
+    </>
+  );
+}

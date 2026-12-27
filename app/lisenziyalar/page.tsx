@@ -1,0 +1,16 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+
+export const metadata: Metadata = { title: "Lisenziyalar, Street50" };
+
+export default function Licences() {
+  return (
+    <main className="plain">
+      <a href="/"><Image src="/img/logo.png" alt="Street50, ana səhifə" width={2000} height={559} /></a>
+      <h1>Lisenziyalar</h1>
+      <p>Küçələrin və binaların yerləşməsi haqqında məlumat: © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> iştirakçıları, ODbL lisenziyası.</p>
+      <p>Müqayisə bölməsindəki fotoşəkillər Wikimedia Commons saytındandır. Müəllif və lisenziya hər şəklin altında göstərilib.</p>
+      <p>Maşın markaları sahiblərinə məxsusdur, oyunun onlarla əlaqəsi yoxdur.</p>
+    </main>
+  );
+}

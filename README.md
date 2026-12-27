@@ -15,7 +15,7 @@ npm run dev
 
 | Ad | Nə üçün |
 | --- | --- |
-| `SETUP_BASE` | Quraşdırma faylının yatdığı ünvan, məsələn GitHub Release |
+| `SETUP_BASE` | Quraşdırma faylı başqa yerdədirsə, onun ünvanı. Boşdursa, son GitHub Release işlənir |
 | `RELEASE_DIR` | Öz kompüterində sınaq üçün faylın qovluğu |
 | `KV_REST_API_URL`, `KV_REST_API_TOKEN` | Görüş yeri üçün Redis (Upstash). Yoxdursa yaddaşda saxlanır, bu yalnız bir nüsxə işləyəndə yetərlidir |
 
@@ -24,4 +24,4 @@ Real şəkillər Wikimedia Commons-dandır, müəllif və lisenziya hər şəkli
 ## Yayımlamaq
 
 1. `Builds/Release` qovluğundakı iki faylı (`version.json` və `Street50-Setup-*.exe`) GitHub-da `street50gaming` reposunun yeni Release-inə yükləyin. Qurulmuş oyunlar yeni versiyanı oradan yoxlayır.
-2. Bu qovluğu (`Site`) hostinqə yerləşdirin və `SETUP_BASE` dəyişənini belə qoyun: `https://github.com/SadiqAslanli/street50gaming/releases/latest/download`
+2. `data/release.json` faylını yeni versiya ilə push edin, Vercel saytı özü yeniləyir. Repo hamıya açıq (public) olmalıdır, yoxsa yükləmə işləmir.

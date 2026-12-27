@@ -19,9 +19,12 @@ const places = [
   { img: "heyder", name: "Heydər parkı", text: "Fəvvarələr və işıqlı xiyaban." },
 ];
 const cars = [
+  { img: "x5", name: "BMW X5", text: "Üç litrlik altı silindrli mühərrik, avtomat qutu. Ağır görünür, amma cəld gedir." },
+  { img: "sorento-2017", name: "Kia Sorento 2017", text: "2.0 turbo dizel, avtomat qutu, dördtəkərli ötürmə. Aşağı dövrlərdə güclü çəkir." },
+  { img: "e240", name: "Mercedes E240", text: "Məşhur “dördgöz”. Yumşaq gediş, avtomat qutu, rahat salon." },
+  { img: "lada2115", name: "Lada 2115", text: "Şəhərin tanış sedanı. Yüngüldür, mexaniki qutu ilə gedir." },
+  { img: "niva-urban", name: "Niva Urban", text: "Dördtəkərli ötürmə. Asfalt bitəndə də yoluna davam edir." },
   { img: "lada2107", name: "07", text: "Hekayə bu maşınla başlayır. Arxası yüngüldür, döngədə tez sürüşür." },
-  { img: "niva", name: "Niva", text: "Dördtəkərli ötürmə. Asfalt bitəndə də yoluna davam edir." },
-  { img: "sorento", name: "Sorento 2003", text: "3,8 litrlik V6 mühərrik. Ağır, rahat və güclüdür." },
   { img: "dena", name: "Xəzər", text: "Müasir salon, böyük monitor, sakit gediş." },
 ];
 const inside = [
@@ -82,14 +85,14 @@ export default function Page() {
 
         <section className="cars" id="masinlar" data-limit="90">
           <div className="head"><h2>Köhnə 07-dən öz qarajınıza</h2><p>Yarışlarda pul qazanın, yeni maşın alın və onu qarajda istədiyiniz kimi dəyişin.</p></div>
-          <div className="lane">
-            {cars.map((c) => (
+          {[cars.slice(0, 4), cars.slice(4)].map((row, i) => <div className={i ? "lane three" : "lane"} key={i}>
+            {row.map((c) => (
               <article key={c.img}>
                 <Image src={`/img/car-${c.img}.png`} alt={`${c.name}, oyundakı görünüşü`} width={800} height={450} sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 25vw" />
                 <h3>{c.name}</h3><p>{c.text}</p>
               </article>
             ))}
-          </div>
+          </div>)}
           <dl className="inside">{inside.map((x) => <div key={x.name}><dt>{x.name}</dt><dd>{x.text}</dd></div>)}</dl>
         </section>
 

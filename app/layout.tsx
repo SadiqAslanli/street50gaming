@@ -6,6 +6,8 @@ const display = localFont({ src: [{ path: "../fonts/SofiaSansExtraCondensed-Bold
 const body = localFont({ src: [{ path: "../fonts/SairaCondensed-Medium.ttf", weight: "500" }, { path: "../fonts/SairaCondensed-Bold.ttf", weight: "700" }], variable: "--body" });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://street50gaming.vercel.app"),
+  openGraph: { title: "Street50", description: "Sumqayıt küçələrində sürüş oyunu. Windows üçün pulsuz.", images: [{ url: "/img/paylas.jpg", width: 1200, height: 630 }], locale: "az_AZ", type: "website" },
   title: "Street50: Sumqayıt küçələrində sürüş oyunu",
   description: "Sumqayıtın küçələrində tək və ya dostlarınızla birlikdə maşın sürün. Windows üçün pulsuz yükləyin.",
 };

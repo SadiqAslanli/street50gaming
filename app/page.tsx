@@ -20,13 +20,25 @@ const places = [
   { img: "heyder", name: "Heydər parkı", text: "Fəvvarələr və işıqlı xiyaban." },
 ];
 const cars = [
-  { img: "x5", name: "BMW X5", text: "Üç litrlik altı silindrli mühərrik, avtomat qutu. Ağır görünür, amma cəld gedir." },
-  { img: "sorento-2017", name: "Kia Sorento 2017", text: "2.0 turbo dizel, avtomat qutu, dördtəkərli ötürmə. Aşağı dövrlərdə güclü çəkir." },
-  { img: "e240", name: "Mercedes E240", text: "Məşhur “dördgöz”. Yumşaq gediş, avtomat qutu, rahat salon." },
-  { img: "lada2115", name: "Lada 2115", text: "Şəhərin tanış sedanı. Yüngüldür, mexaniki qutu ilə gedir." },
-  { img: "niva-urban", name: "Niva Urban", text: "Dördtəkərli ötürmə. Asfalt bitəndə də yoluna davam edir." },
   { img: "lada2107", name: "07", text: "Hekayə bu maşınla başlayır. Arxası yüngüldür, döngədə tez sürüşür." },
+  { img: "niva", name: "Niva", text: "Klassik Niva. Dördtəkərli ötürmə, hündür asqı, torpaq yolda evindədir." },
+  { img: "niva-urban", name: "Niva Urban", text: "Eyni etibarlı Niva, şəhər üçün yenilənmiş görünüşdə." },
+  { img: "lada2115", name: "Lada 2115", text: "Şəhərin tanış sedanı. Yüngüldür, mexaniki qutu ilə gedir." },
   { img: "dena", name: "Xəzər", text: "Müasir salon, böyük monitor, sakit gediş." },
+  { img: "prius", name: "Toyota Prius", text: "Hibrid mühərrik, pilləsiz qutu. Şəhərdə demək olar səssiz gedir." },
+  { img: "corolla", name: "Toyota Corolla", text: "Sadə, etibarlı, qənaətli. Hər gün üçün sedan." },
+  { img: "elantra", name: "Hyundai Elantra", text: "Cəld sükan, yığcam gövdə, rahat salon." },
+  { img: "e240", name: "Mercedes E240", text: "Məşhur “dördgöz”. Yumşaq gediş, avtomat qutu, rahat salon." },
+  { img: "sorento", name: "Kia Sorento 2003", text: "3,8 litrlik V6 mühərrik. Ağır, rahat və güclüdür." },
+  { img: "sorento-2017", name: "Kia Sorento 2017", text: "2.0 turbo dizel, avtomat qutu, dördtəkərli ötürmə. Aşağı dövrlərdə güclü çəkir." },
+  { img: "sorento-2021", name: "Kia Sorento 2021", text: "2.2 turbo dizel, səkkiz pilləli qutu. Dördtəkərli ötürmə, künclü və möhkəm görünüş." },
+  { img: "optima", name: "Kia Optima", text: "İdman ruhlu sedan. Asqısı sərtdir, döngəni yaxşı alır." },
+  { img: "k5", name: "Kia K5 2022", text: "Optimanın davamçısı. İti faralar, qəhvəyi dəri salon." },
+  { img: "sonata", name: "Hyundai Sonata", text: "Geniş salon, yumşaq asqı, uzun yol üçün rahat sedan." },
+  { img: "sonata-2021", name: "Hyundai Sonata 2021", text: "Kupe kimi alçaq gövdə, səkkiz pilləli avtomat qutu." },
+  { img: "camry", name: "Toyota Camry", text: "Sakit və möhkəm biznes sedanı." },
+  { img: "camry-2020", name: "Toyota Camry 2020", text: "Yeni nəsil Camry. Daha alçaq, daha güclü, sükana daha tez cavab verir." },
+  { img: "x5", name: "BMW X5", text: "Üç litrlik altı silindrli mühərrik, avtomat qutu. Ağır görünür, amma cəld gedir." },
 ];
 const inside = [
   { name: "Canlı şəhər", text: "Avtobuslar marşrut üzrə işləyir, piyadalar yolu keçir, svetoforlar növbə ilə yanır." },
@@ -87,7 +99,7 @@ export default function Page() {
 
         <section className="cars" id="masinlar" data-limit="90">
           <div className="head"><h2>Köhnə 07-dən öz qarajınıza</h2><p>Yarışlarda pul qazanın, yeni maşın alın və onu qarajda istədiyiniz kimi dəyişin.</p></div>
-          {[cars.slice(0, 4), cars.slice(4)].map((row, i) => <div className={i ? "lane three" : "lane"} key={i}>
+          {[0, 4, 8, 12, 16].map((n) => cars.slice(n, n + 4)).map((row, i) => <div className={row.length < 4 ? "lane three" : i ? "lane more" : "lane"} key={i}>
             {row.map((c) => (
               <article key={c.img}>
                 <Image src={`/img/car-${c.img}.png`} alt={`${c.name}, oyundakı görünüşü`} width={800} height={450} sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 25vw" />

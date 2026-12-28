@@ -32,7 +32,7 @@ const inside = [
   { name: "Canlı şəhər", text: "Avtobuslar marşrut üzrə işləyir, piyadalar yolu keçir, svetoforlar növbə ilə yanır." },
   { name: "Yol polisi", text: "Sürət həddini aşsanız, arxanızca düşə bilər." },
   { name: "Maşının monitoru", text: "Xəritə, radio, öz mahnılarınız və YouTube sürərkən əlinizin altındadır." },
-  { name: "Qaraj", text: "Rəngi, diskləri, asqını və nömrəni zövqünüzə görə dəyişin." },
+  { name: "Qaraj", text: "Rəngi, diskləri, asqını və nömrəni zövqünüzə görə dəyişin. Qabaq və arxa şüşəyə öz yazınızı yazın." },
 ];
 const commons = "https://commons.wikimedia.org/wiki/File:";
 const pairs = [
@@ -59,7 +59,7 @@ export default function Page() {
           <div className="layer" data-depth="0.8"><Image src="/img/hero-car.png" alt="Qırmızı 07 yaş yolda sürətlənir, egzozundan alov çıxır" fill priority sizes="100vw" /></div>
           <div className="lead">
             <h1>Sumqayıt küçələrində sükan arxasına keçin</h1>
-            <p>Tanış küçələr, canlı nəqliyyat, dəyişən hava. Tək sürün və ya dostlarınızı öz serverinizə dəvət edin.</p>
+            <p>Tanış küçələr, canlı nəqliyyat, dəyişən hava. Tək sürün və ya dostlarınızı öz serverinizə dəvət edin. Kompüterdə və telefonda.</p>
             <a className="btn big" href="/download/latest">Windows üçün yüklə</a>
             <a className="btn big phone" href="/download/android">Telefon üçün yüklə</a>
             <small>Pulsuz, versiya {release.version}, {mb} MB</small>
@@ -106,7 +106,7 @@ export default function Page() {
             <ol>
               <li><b>Server açın.</b> Ad verin, istəsəniz, şifrə qoyun və şəhərə daxil olun.</li>
               <li><b>Dostunuzu dəvət edin.</b> Eyni Wi-Fi şəbəkəsində olan dostunuz serveri siyahıda görür. Başqa evdən qoşulmaq hər iki tərəfin internet provayderindən asılıdır.</li>
-              <li><b>Birlikdə sürün.</b> Hamı eyni maşınları, avtobusları və svetoforları görür.</li>
+              <li><b>Birlikdə sürün.</b> Hamı eyni maşınları, avtobusları və svetoforları görür. Sol pəncərəni açsanız, musiqiniz yaxındakı dostlarınıza da çatır.</li>
             </ol>
           </div>
         </section>

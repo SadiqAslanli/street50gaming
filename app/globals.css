@@ -72,6 +72,7 @@ figcaption p { line-height: 1.35; margin-top: .2rem; }
 .lane::before { content: ""; position: absolute; z-index: -1; left: calc(var(--side) * -1); right: calc(var(--side) * -1); top: 4.2rem; height: 9.5rem; background: linear-gradient(90deg, #0000 50%, var(--asphalt) 0) 0 50% / 9rem 8px, linear-gradient(var(--paper), var(--paper)) 0 50% / 100% 8px no-repeat, var(--asphalt); }
 .lane.more { margin-top: 3.5rem; }
 .lane.three { grid-template-columns: repeat(3, 1fr); margin-top: 3.5rem; }
+.lane.three.first { margin-top: 0; }
 .lane img { width: 100%; height: 13rem; object-fit: contain; object-position: 50% 60%; }
 .lane h3 { margin-top: 2rem; font-size: 2.4rem; }
 .inside { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-top: clamp(2.5rem, 5vw, 4rem); padding-top: 1.6rem; border-top: 6px solid var(--asphalt); }

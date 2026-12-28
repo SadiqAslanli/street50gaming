@@ -26,10 +26,12 @@ const cars = [
   { img: "lada2115", name: "Lada 2115", text: "Şəhərin tanış sedanı. Yüngüldür, mexaniki qutu ilə gedir." },
   { img: "dena", name: "Xəzər", text: "Müasir salon, böyük monitor, sakit gediş." },
   { img: "prius", name: "Toyota Prius", text: "Hibrid mühərrik, pilləsiz qutu. Şəhərdə demək olar səssiz gedir." },
+  { img: "megane-3", name: "Renault Megane 3", text: "Beş pilləli mexaniki qutu, sakit gediş. Döngədə arxası yolu yaxşı tutur." },
   { img: "corolla", name: "Toyota Corolla", text: "Sadə, etibarlı, qənaətli. Hər gün üçün sedan." },
   { img: "elantra", name: "Hyundai Elantra", text: "Cəld sükan, yığcam gövdə, rahat salon." },
   { img: "e240", name: "Mercedes E240", text: "Məşhur “dördgöz”. Yumşaq gediş, avtomat qutu, rahat salon." },
   { img: "sorento", name: "Kia Sorento 2003", text: "3,8 litrlik V6 mühərrik. Ağır, rahat və güclüdür." },
+  { img: "pajero", name: "Mitsubishi Pajero 1998", text: "3,5 litrlik V6, dördtəkərli ötürmə. Hündürdür, ehtiyat təkəri arxa qapıdadır." },
   { img: "sorento-2017", name: "Kia Sorento 2017", text: "2.0 turbo dizel, avtomat qutu, dördtəkərli ötürmə. Aşağı dövrlərdə güclü çəkir." },
   { img: "sorento-2021", name: "Kia Sorento 2021", text: "2.2 turbo dizel, səkkiz pilləli qutu. Dördtəkərli ötürmə, künclü və möhkəm görünüş." },
   { img: "optima", name: "Kia Optima", text: "İdman ruhlu sedan. Asqısı sərtdir, döngəni yaxşı alır." },
@@ -99,7 +101,7 @@ export default function Page() {
 
         <section className="cars" id="masinlar" data-limit="90">
           <div className="head"><h2>Köhnə 07-dən öz qarajınıza</h2><p>Yarışlarda pul qazanın, yeni maşın alın və onu qarajda istədiyiniz kimi dəyişin.</p></div>
-          {[0, 4, 8, 12, 16].map((n) => cars.slice(n, n + 4)).map((row, i) => <div className={row.length < 4 ? "lane three" : i ? "lane more" : "lane"} key={i}>
+          {[0, 3, 6, 9, 12, 15, 18].map((n) => cars.slice(n, n + 3)).map((row, i) => <div className={i ? "lane three" : "lane three first"} key={i}>
             {row.map((c) => (
               <article key={c.img}>
                 <Image src={`/img/car-${c.img}.png`} alt={`${c.name}, oyundakı görünüşü`} width={800} height={450} sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 25vw" />

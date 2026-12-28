@@ -32,7 +32,7 @@ const cars = [
   { img: "e240", name: "Mercedes E240", text: "Məşhur “dördgöz”. Yumşaq gediş, avtomat qutu, rahat salon." },
   { img: "sorento", name: "Kia Sorento 2003", text: "3,8 litrlik V6 mühərrik. Ağır, rahat və güclüdür." },
   { img: "pajero", name: "Mitsubishi Pajero 1998", text: "3,5 litrlik V6, dördtəkərli ötürmə. Hündürdür, ehtiyat təkəri arxa qapıdadır." },
-  { img: "bmw-patrul", name: "BMW 320i Yol Patrul Xidməti", text: "Polis maşını: mayaklar, iki cür sirena və səsinizi rupordan küçəyə verən telsiz. Qayda pozanı saxlayıb protokol yaza bilərsiniz." },
+  { img: "bmw-patrul", name: "BMW 320i Yol Patrul Xidməti", text: "Polis maşını: mayaklar, iki cür sirena və səsinizi rupordan küçəyə verən telsiz. Sabitlik sistemi maşını döngədə yolda saxlayır." },
   { img: "sorento-2017", name: "Kia Sorento 2017", text: "2.0 turbo dizel, avtomat qutu, dördtəkərli ötürmə. Aşağı dövrlərdə güclü çəkir." },
   { img: "sorento-2021", name: "Kia Sorento 2021", text: "2.2 turbo dizel, səkkiz pilləli qutu. Dördtəkərli ötürmə, künclü və möhkəm görünüş." },
   { img: "optima", name: "Kia Optima", text: "İdman ruhlu sedan. Asqısı sərtdir, döngəni yaxşı alır." },
@@ -121,7 +121,7 @@ export default function Page() {
             <ol>
               <li><b>Server açın.</b> Ad verin, istəsəniz, şifrə qoyun və şəhərə daxil olun.</li>
               <li><b>Dostunuzu dəvət edin.</b> Eyni Wi-Fi şəbəkəsində olan dostunuz serveri siyahıda görür. Başqa evdən qoşulmaq hər iki tərəfin internet provayderindən asılıdır.</li>
-              <li><b>Birlikdə sürün.</b> Hamı eyni maşınları, avtobusları və svetoforları görür. Sol pəncərəni açsanız, musiqiniz yaxındakı dostlarınıza da çatır.</li>
+              <li><b>Birlikdə sürün.</b> Hamı eyni maşınları, avtobusları və svetoforları görür. Sol pəncərəni açsanız, musiqiniz yaxındakı dostlarınıza da çatır. K düyməsi ilə hamıya yaza, Enter ilə dostunuzun maşınına minə bilərsiniz.</li>
             </ol>
           </div>
         </section>

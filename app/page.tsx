@@ -32,6 +32,7 @@ const cars = [
   { img: "e240", name: "Mercedes E240", text: "Məşhur “dördgöz”. Yumşaq gediş, avtomat qutu, rahat salon." },
   { img: "sorento", name: "Kia Sorento 2003", text: "3,8 litrlik V6 mühərrik. Ağır, rahat və güclüdür." },
   { img: "pajero", name: "Mitsubishi Pajero 1998", text: "3,5 litrlik V6, dördtəkərli ötürmə. Hündürdür, ehtiyat təkəri arxa qapıdadır." },
+  { img: "bmw-patrul", name: "BMW 320i Yol Patrul Xidməti", text: "Polis maşını: mayaklar, iki cür sirena və səsinizi rupordan küçəyə verən telsiz. Qayda pozanı saxlayıb protokol yaza bilərsiniz." },
   { img: "sorento-2017", name: "Kia Sorento 2017", text: "2.0 turbo dizel, avtomat qutu, dördtəkərli ötürmə. Aşağı dövrlərdə güclü çəkir." },
   { img: "sorento-2021", name: "Kia Sorento 2021", text: "2.2 turbo dizel, səkkiz pilləli qutu. Dördtəkərli ötürmə, künclü və möhkəm görünüş." },
   { img: "optima", name: "Kia Optima", text: "İdman ruhlu sedan. Asqısı sərtdir, döngəni yaxşı alır." },

@@ -73,9 +73,10 @@ figcaption p { line-height: 1.35; margin-top: .2rem; }
 .lane.more { margin-top: 3.5rem; }
 .lane.three { grid-template-columns: repeat(3, 1fr); margin-top: 3.5rem; }
 .lane.three.first { margin-top: 0; }
+@media (min-width: 1101px) { .lane.three article:only-child { grid-column: 2; } }
 .lane img { width: 100%; height: 13rem; object-fit: contain; object-position: 50% 60%; }
 .lane h3 { margin-top: 2rem; font-size: 2.4rem; }
-.inside { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; margin-top: clamp(2.5rem, 5vw, 4rem); padding-top: 1.6rem; border-top: 6px solid var(--asphalt); }
+.inside { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1.5rem; margin-top: clamp(2.5rem, 5vw, 4rem); padding-top: 1.6rem; border-top: 6px solid var(--asphalt); }
 dd { margin-top: .4rem; line-height: 1.4; }
 
 .online { position: relative; min-height: 100svh; display: flex; align-items: flex-end; justify-content: flex-end; overflow: clip; padding: 24rem var(--side) 0; }

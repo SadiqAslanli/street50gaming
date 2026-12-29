@@ -47,6 +47,7 @@ const inside = [
   { name: "Canlı şəhər", text: "Avtobuslar marşrut üzrə işləyir, piyadalar yolu keçir, svetoforlar növbə ilə yanır." },
   { name: "Yol polisi", text: "Sürət həddini aşsanız, arxanızca düşə bilər." },
   { name: "Maşının monitoru", text: "Xəritə, radio, öz mahnılarınız və YouTube sürərkən əlinizin altındadır." },
+  { name: "Telefonda", text: "Ekrandakı sükanla sürün, barmağınızla ətrafa baxın, salondakı düymələrə toxunub işlədin. Sükanın tərəfini ayarlardan dəyişmək olur." },
   { name: "Qaraj", text: "Rəngi, diskləri, asqını və nömrəni zövqünüzə görə dəyişin. Qabaq və arxa şüşəyə öz yazınızı yazın." },
 ];
 const commons = "https://commons.wikimedia.org/wiki/File:";
@@ -102,7 +103,7 @@ export default function Page() {
 
         <section className="cars" id="masinlar" data-limit="90">
           <div className="head"><h2>Köhnə 07-dən öz qarajınıza</h2><p>Yarışlarda pul qazanın, yeni maşın alın və onu qarajda istədiyiniz kimi dəyişin.</p></div>
-          {[0, 3, 6, 9, 12, 15, 18].map((n) => cars.slice(n, n + 3)).map((row, i) => <div className={i ? "lane three" : "lane three first"} key={i}>
+          {Array.from({ length: Math.ceil(cars.length / 3) }, (_, n) => cars.slice(n * 3, n * 3 + 3)).map((row, i) => <div className={i ? "lane three" : "lane three first"} key={i}>
             {row.map((c) => (
               <article key={c.img}>
                 <Image src={`/img/car-${c.img}.png`} alt={`${c.name}, oyundakı görünüşü`} width={800} height={450} sizes="(max-width: 700px) 90vw, (max-width: 1100px) 45vw, 25vw" />
@@ -121,7 +122,7 @@ export default function Page() {
             <ol>
               <li><b>Server açın.</b> Ad verin, istəsəniz, şifrə qoyun və şəhərə daxil olun.</li>
               <li><b>Dostunuzu dəvət edin.</b> Eyni Wi-Fi şəbəkəsində olan dostunuz serveri siyahıda görür. Başqa evdən qoşulmaq hər iki tərəfin internet provayderindən asılıdır.</li>
-              <li><b>Birlikdə sürün.</b> Hamı eyni maşınları, avtobusları və svetoforları görür. Sol pəncərəni açsanız, musiqiniz yaxındakı dostlarınıza da çatır. K düyməsi ilə hamıya yaza, Enter ilə dostunuzun maşınına minə bilərsiniz.</li>
+              <li><b>Birlikdə sürün.</b> Telefon və kompüter eyni serverə qoşula bilir, bunun üçün ikisində də 0.6 versiyası olmalıdır. Hamı eyni maşınları, avtobusları və svetoforları görür. Sol pəncərəni açsanız, musiqiniz yaxındakı dostlarınıza da çatır. K düyməsi ilə hamıya yaza, Enter ilə dostunuzun maşınına minə bilərsiniz.</li>
             </ol>
           </div>
         </section>

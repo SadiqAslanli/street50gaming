@@ -1,6 +1,14 @@
 {
- "version": "0.6.0",
+ "version": "0.6.1",
  "file": "Street50-Android.apk",
- "tag": "android-0.6.0",
- "size": 964686881
+ "tag": "android-0.6.1",
+ "size": 978276469,
+ "versionCode": 601,
+ "versionName": "0.6.1",
+ "latestVersion": "0.6.1",
+ "minimumSupportedVersion": "0.1.0",
+ "updateDownloadUrl": "https://github.com/SadiqAslanli/street50gaming/releases/download/android-0.6.1/Street50-Android.apk",
+ "sha256": "2b6b3fe07b8670b22a7886c0b107678187179617a8f928692db72f21196bf96a",
+ "mandatoryUpdate": false,
+ "releaseNotes": "Doqquz avtosalon əlavə olundu: şüşəli zallar, içəridə oyunun real maşınları. Benzin, yanacaq göstəricisi və doldurma. W sönülü mühərriki işə salır. Spidometrlər tam görünür, kapotdakı açıqlıq bağlandı, arxa şüşələr plyonkalıdır. Dəyişdiyin düymələr yadda qalır. Onlaynda sərnişin oturanda maşın hamar gedir. Avtobuslar və maşınların dönməsi düzəldi. Telefon versiyası özü yenilik yoxlayır."
 }

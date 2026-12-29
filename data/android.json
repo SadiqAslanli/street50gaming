@@ -1,14 +1,14 @@
 {
- "version": "0.6.1",
+ "version": "0.6.2",
  "file": "Street50-Android.apk",
- "tag": "android-0.6.1",
- "size": 978276469,
- "versionCode": 601,
- "versionName": "0.6.1",
- "latestVersion": "0.6.1",
+ "tag": "android-0.6.2",
+ "size": 1052728693,
+ "versionCode": 602,
+ "versionName": "0.6.2",
+ "latestVersion": "0.6.2",
  "minimumSupportedVersion": "0.1.0",
- "updateDownloadUrl": "https://github.com/SadiqAslanli/street50gaming/releases/download/android-0.6.1/Street50-Android.apk",
- "sha256": "2b6b3fe07b8670b22a7886c0b107678187179617a8f928692db72f21196bf96a",
+ "updateDownloadUrl": "https://github.com/SadiqAslanli/street50gaming/releases/download/android-0.6.2/Street50-Android.apk",
+ "sha256": "83823f17d9f30b5cd01efcdbfca2a9d00d7262d2f344f1fe8905a4688e974023",
  "mandatoryUpdate": false,
- "releaseNotes": "Doqquz avtosalon əlavə olundu: şüşəli zallar, içəridə oyunun real maşınları. Benzin, yanacaq göstəricisi və doldurma. W sönülü mühərriki işə salır. Spidometrlər tam görünür, kapotdakı açıqlıq bağlandı, arxa şüşələr plyonkalıdır. Dəyişdiyin düymələr yadda qalır. Onlaynda sərnişin oturanda maşın hamar gedir. Avtobuslar və maşınların dönməsi düzəldi. Telefon versiyası özü yenilik yoxlayır."
+ "releaseNotes": "Saray və Saray–Corat yolu: xəritə cənuba və şərqə böyüdü. MERO-nun arxasında Yeni Sumqayıt qəsəbəsi. İcra hakimiyyətinin qarşısındakı meydan yenidən quruldu. Benzin 4 dəfə gec bitir, benzindoldurmalar xəritədə görünür. Şüşəsilənlər şüşəyə uyğunlaşdı. Bina adları, arxa plyonka və oturan adamın ayaqları düzəldi. Onlayn üçün hamıda 0.6.2 olmalıdır."
 }

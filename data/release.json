@@ -1,7 +1,7 @@
 {
- "version": "0.5.11",
- "file": "Street50-Setup-0.5.11.exe",
- "size": 940975197,
- "sha256": "b1aba2d7a8635879bc2c8d2c3b44f4b60c6c57dd83ffd2ac01b856249b609417",
- "news": "Sumqayıt xəritəsi: yol xətləri və oxlar daha kəsilmir, yolun ortasındakı stol və oturacaqlar yığışdırılıb, arxa-arxaya düşən ikinci zebralar silinib. 59 məktəb və bağçanın görünüşü realına yaxınlaşdırılıb."
+ "version": "0.6.0",
+ "file": "Street50-Setup-0.6.0.exe",
+ "size": 961555705,
+ "sha256": "dcebe38bff10b0da58ce01bab8d44b3c3d8c109c677fa8caf848ab1937398f6b",
+ "news": "Sumqayıtın evləri və otu yeniləndi. Faralar yolu uzağa işıqlandırır, qabaqdakı maşını ağartmır. Avtobuslar dönməzdən əvvəl düzgün zolağa keçir. Oyun açılanda yükləmə ekranı var. Telefon və kompüter eyni serverdə oynaya bilir. Telefonda ekran sükanı, barmaqla ətrafa baxmaq və yeni düymələr əlavə olundu."
 }

@@ -1,7 +1,7 @@
 {
- "version": "0.6.5",
- "file": "Street50-Setup-0.6.5.exe",
- "size": 869409774,
- "sha256": "a9ae0eee931525f6397e083083ad90eb2517a3605122a07acdd7a9e44699e3c4",
- "news": "Səsli söhbət xeyli gücləndi. Qaraj indi pauzadan açılır: detalları, rəngi və diskləri oyundan çıxmadan dəyişin. Yüksək sürətdə kəskin dönəndə maşın drift atır. Əllər roldan ayrılmır, dönmə işığı və şüşəsilən qolları görünür. Mühərrik sönəndə işıqlar və monitor sönür, yananda monitor STREET50 yazısı ilə açılır. Salon işığı arxanı da işıqlandırır. 17-ci mikrorayonun dairəsi əslinə uyğun quruldu. Güzgülərin qırağı düzəldi, pultun titrəməsi zəiflədi, ekran kartına yük azaldı."
+ "version": "0.6.5.1",
+ "file": "Street50-Setup-0.6.5.1.exe",
+ "size": 869221158,
+ "sha256": "c8884746ba626d8155115ef8c6baa35ab27e1c111cbb8695db431a38192ca395",
+ "news": "Arxadan baxanda sürətdə bulanıqlıq xeyli azaldı. Drift indi ayarlardan açılıb-bağlanır (Ayarlar, Sürüş), oyunun içində də. Salon işığını yandıranda sürücü əlini lampaya atır. Yol və divarlar daha aydın, kölgələr daha iti görünür, High səviyyəsinin rəngləri canlandı."
 }

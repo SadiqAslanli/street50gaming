@@ -1,7 +1,7 @@
 {
- "version": "0.6.4",
- "file": "Street50-Setup-0.6.4.exe",
- "size": 869000744,
- "sha256": "74f7418cf4a7402b0e9ec40da7707219a67a00eaf33c19fa88b45df0725af7e3",
- "news": "Polis BMW 320i yenidən modelləşdirildi: qabaq, faralar, arxa fənərlər, disklər, dövlət nişanı və lentlər əslinə uyğunlaşdırıldı. Düymələr: V səsli söhbət, 6 peç, J yalnız polis telsizi. Açılan lyuk indi qarajda təkmilləşdirmə kimi alınır. Avtomat ötürücü sürət azalanda vaxtında aşağı düşür. Mahnı dəyişəndə oyunun donması aradan qaldırıldı. Sürücünün qolları və əlinin rəngi düzəldi. Pultdan siçana keçəndə ekranda qalan imleç düzəldi."
+ "version": "0.6.5",
+ "file": "Street50-Setup-0.6.5.exe",
+ "size": 869409774,
+ "sha256": "a9ae0eee931525f6397e083083ad90eb2517a3605122a07acdd7a9e44699e3c4",
+ "news": "Səsli söhbət xeyli gücləndi. Qaraj indi pauzadan açılır: detalları, rəngi və diskləri oyundan çıxmadan dəyişin. Yüksək sürətdə kəskin dönəndə maşın drift atır. Əllər roldan ayrılmır, dönmə işığı və şüşəsilən qolları görünür. Mühərrik sönəndə işıqlar və monitor sönür, yananda monitor STREET50 yazısı ilə açılır. Salon işığı arxanı da işıqlandırır. 17-ci mikrorayonun dairəsi əslinə uyğun quruldu. Güzgülərin qırağı düzəldi, pultun titrəməsi zəiflədi, ekran kartına yük azaldı."
 }

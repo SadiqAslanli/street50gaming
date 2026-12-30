@@ -1,7 +1,7 @@
 {
- "version": "0.6.2",
- "file": "Street50-Setup-0.6.2.exe",
- "size": 824010936,
- "sha256": "1fd3adccd2b289df488ed776599b37baf474ae627c9e4f7a699cd8e6004714c7",
- "news": "Saray və Saray–Corat yolu: xəritə cənuba və şərqə böyüdü. MERO-nun arxasında Yeni Sumqayıt qəsəbəsi. İcra hakimiyyətinin qarşısındakı meydan yenidən quruldu. Benzin 4 dəfə gec bitir, benzindoldurmalar xəritədə görünür. Şüşəsilənlər şüşəyə uyğunlaşdı. Bina adları, arxa plyonka və oturan adamın ayaqları düzəldi. Onlayn üçün hamıda 0.6.2 olmalıdır."
+ "version": "0.6.3",
+ "file": "Street50-Setup-0.6.3.exe",
+ "size": 868220101,
+ "sha256": "ebfd7c666197da76bac3ae3f588b3ac1bde47608a41655ff32f27b32b3e16310",
+ "news": "Onlayn SƏSLİ SÖHBƏT: J düyməsini (polis maşınında 6) saxla və danış, şəhərdəki hamı eşidir. Polis telsizinin səsi indi bağlı pəncərədə də aydın eşidilir və az gecikir. Yeni ULTRA qrafika səviyyəsi: canlı rənglər, yarpaqlı ağaclar, daha yaxşı işıq və kölgələr. Uzaq binalar yüngülləşdi, oyun daha sürətli işləyir. Polis idarəsi, KIA salonu və Sumqayıt Mebel Mərkəzi yenidən quruldu. Məhkəmənin yanında bir-birinə girən binalar düzəldi. VAZ 2107-nin salonundakı borular və radar səsi yığışdırıldı."
 }

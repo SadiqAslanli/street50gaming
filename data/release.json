@@ -1,7 +1,7 @@
 {
- "version": "0.6.3",
- "file": "Street50-Setup-0.6.3.exe",
- "size": 868220101,
- "sha256": "ebfd7c666197da76bac3ae3f588b3ac1bde47608a41655ff32f27b32b3e16310",
- "news": "Onlayn SƏSLİ SÖHBƏT: J düyməsini (polis maşınında 6) saxla və danış, şəhərdəki hamı eşidir. Polis telsizinin səsi indi bağlı pəncərədə də aydın eşidilir və az gecikir. Yeni ULTRA qrafika səviyyəsi: canlı rənglər, yarpaqlı ağaclar, daha yaxşı işıq və kölgələr. Uzaq binalar yüngülləşdi, oyun daha sürətli işləyir. Polis idarəsi, KIA salonu və Sumqayıt Mebel Mərkəzi yenidən quruldu. Məhkəmənin yanında bir-birinə girən binalar düzəldi. VAZ 2107-nin salonundakı borular və radar səsi yığışdırıldı."
+ "version": "0.6.4",
+ "file": "Street50-Setup-0.6.4.exe",
+ "size": 869000744,
+ "sha256": "74f7418cf4a7402b0e9ec40da7707219a67a00eaf33c19fa88b45df0725af7e3",
+ "news": "Polis BMW 320i yenidən modelləşdirildi: qabaq, faralar, arxa fənərlər, disklər, dövlət nişanı və lentlər əslinə uyğunlaşdırıldı. Düymələr: V səsli söhbət, 6 peç, J yalnız polis telsizi. Açılan lyuk indi qarajda təkmilləşdirmə kimi alınır. Avtomat ötürücü sürət azalanda vaxtında aşağı düşür. Mahnı dəyişəndə oyunun donması aradan qaldırıldı. Sürücünün qolları və əlinin rəngi düzəldi. Pultdan siçana keçəndə ekranda qalan imleç düzəldi."
 }

@@ -1,7 +1,7 @@
 {
- "version": "0.6.7",
- "file": "Street50-Setup-0.6.7.exe",
- "size": 1012620504,
- "sha256": "1a51fffeaf7b811e11d44e78675697999abb91b341767a28ddb842a4d4a218eb",
- "news": "Telefon gəldi: 2 düyməsi ilə əldə açılır, mağazadan tutacaq alıb maşına da bərkidə bilərsiniz; tutacaqda kilid ekranı saatı göstərir, əl telefonu oradan götürür. Cərimə gələndə telefonun kilid ekranında protokol nömrəsi görünür: SMS Cərimə tətbiqində maddəsi, şəkli və videosu var, oradan ödənir. 40-70 km/saat sürətdə kəskin dönəndə maşının daxili təkərləri bir anlığa qalxıb düşür, daha sürətlə drift olur. Kamera ilə şəkil çəkilir. Sahil, Sülh küçəsi və Heydər parkı real şəkillərə görə yenidən quruldu: binalar, yaşıllıq, səkilər. Gəmi yellənir, disk fırlanır. Zebralar və silinmiş orta xətlər düzəldi. İnsanların görünüşü və yerişi daha realdır. Siqnal verəndə əl əyilmir."
+ "version": "0.6.8",
+ "file": "Street50-Setup-0.6.8.exe",
+ "size": 1012488923,
+ "sha256": "995f0518bcfd868a557fee9ec273a07efc56ef8d91df50ddb42e72a6bf3d1ae7",
+ "news": "İnsanların ağ işıq saçması düzəldi. İki təkər indi təbiidir: maşın kəskin dönəndə ağırlığına görə yavaş-yavaş qalxır və düşür; yalnız parametrlərdə drift bağlı olanda işləyir. Yan güzgüləri maşının monitorundan əymək olur: Maşın, Yan güzgülər. Telefon bir əldə olanda o biri əl sükanda qalır. Expressbank-ın arxasındakı binanın divarları qayıtdı, yeni reklam lövhəsinə admin elanı qoyuldu."
 }

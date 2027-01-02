@@ -1,7 +1,7 @@
 {
- "version": "0.6.5.1",
- "file": "Street50-Setup-0.6.5.1.exe",
- "size": 869221158,
- "sha256": "c8884746ba626d8155115ef8c6baa35ab27e1c111cbb8695db431a38192ca395",
- "news": "Arxadan baxanda sürətdə bulanıqlıq xeyli azaldı. Drift indi ayarlardan açılıb-bağlanır (Ayarlar, Sürüş), oyunun içində də. Salon işığını yandıranda sürücü əlini lampaya atır. Yol və divarlar daha aydın, kölgələr daha iti görünür, High səviyyəsinin rəngləri canlandı."
+ "version": "0.6.6",
+ "file": "Street50-Setup-0.6.6.exe",
+ "size": 1009268756,
+ "sha256": "dd89a876c3490200704ab43b73e786dbf011ddd6ed1599e6b78e315c65b2700b",
+ "news": "Şəhər böyüdü: Sülh Plaza kəsişməsi, avtovağzal girişi, Markova, Kontakt və Pioner ətrafı, Saray körpüsü, fəvvarəli bağ və kollec əlavə olundu. İşıqforlar və radarlar artdı, yol xətləri düzəldi. Trafik qırmızıda dayanır, dönərkən öz zolağında qalır. Salonda kameranın yerini özünüz seçirsiniz, xəritə dairəvidir. Siqnal, uzaq işıq və sürət qolunda əl hərəkətləri düzəldi. Güzgülər daha işıqlıdır. Zəif kompüterlərdə binaların divarından keçmək düzəldi. Salon işığının lampası tavanda görünür və yanır. Lyuk olmayan maşında ulduz tavan tavanı tam tutur. Günlüyə uzananda siqnal verəndə əl düzgün hərəkət edir. Bayraqlar parça kimi dalğalanır, girişdəki dirəkdə böyük bayraq var. Girişdəki SUMQAYIT yazısı böyüdü. Radar bildirişi yığcam oldu. Top Servisin binası düzəldi."
 }

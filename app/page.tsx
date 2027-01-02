@@ -144,7 +144,7 @@ export default function Page() {
           </dl>
         </section>
       </main>
-      <footer><Image src="/img/logo.png" alt="Street50" width={2000} height={559} /><p>Maşın markaları sahiblərinə məxsusdur, oyunun onlarla əlaqəsi yoxdur.</p><a href="/lisenziyalar">Lisenziyalar</a></footer>
+      <footer><Image src="/img/logo.png" alt="Street50" width={2000} height={559} /><p>Maşın markaları sahiblərinə məxsusdur, oyunun onlarla əlaqəsi yoxdur.<br />© 2026-2027 Street50. Bütün hüquqlar qorunur.</p><a href="/lisenziyalar">Lisenziyalar</a></footer>
     </>
   );
 }

@@ -4,8 +4,9 @@
 export type Open = { id: string; key: string; name: string; owner: string; version: string; players: number; most: number; locked: boolean; strict: boolean; addr: string; lan: string[] };
 const LIFE = 14; // seconds a server stays listed after its last word
 
-const url = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL, token = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
-async function redis(...commands: (string | number)[][]): Promise<unknown[]> {
+export const url = process.env.KV_REST_API_URL ?? process.env.UPSTASH_REDIS_REST_URL;
+const token = process.env.KV_REST_API_TOKEN ?? process.env.UPSTASH_REDIS_REST_TOKEN;
+export async function redis(...commands: (string | number)[][]): Promise<unknown[]> {
   const r = await fetch(url + "/pipeline", { method: "POST", headers: { Authorization: "Bearer " + token }, body: JSON.stringify(commands), cache: "no-store" });
   if (!r.ok) throw new Error("store " + r.status);
   return ((await r.json()) as { result: unknown }[]).map((x) => x.result);
